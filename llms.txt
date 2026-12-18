@@ -1,6 +1,6 @@
 # @motifx-community/i18n
 
-> Reactive translations (ICU subset, plurals, lazy locales, Intl formatting, RTL) for MotifJS (@motifx/core). Version 0.1.0-beta.0: a preview, its API may still change before 1.0.
+> Reactive translations (ICU subset, plurals, lazy locales, Intl formatting, RTL) for MotifJS (@motifx/core). Version 0.1.0-beta.1: a preview, its API may still change before 1.0.
 
 Translations for **MotifJS** (`@motifx/core`) apps: message catalogs with an ICU subset (placeholders, plurals,
 `select`, numbers), locales loaded when first used, `Intl` formatting of dates, numbers and relative times, and the

@@ -1,6 +1,6 @@
 {
   "name": "@motifx-community/i18n",
-  "version": "0.1.0-beta.0",
+  "version": "0.1.0-beta.1",
   "description": "Reactive translations (ICU subset, plurals, lazy locales, Intl formatting, RTL) for MotifJS (@motifx/core)",
   "keywords": [
     "motifjs",
