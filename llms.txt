@@ -11,7 +11,7 @@ page's `lang` and `dir` kept in step. A text bound in a getter follows the local
 ## Install
 
 ```sh
-npm i @motifx/core@next @motifx-community/i18n@beta
+npm i @motifx/core @motifx-community/i18n@beta
 ```
 
 ## Use
